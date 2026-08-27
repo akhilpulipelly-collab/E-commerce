@@ -214,11 +214,6 @@ Feel free to open an issue for any questions or concerns regarding the project s
 
 ---
 
-## 📝 License
-
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for complete details.
-
----
 
 <p align="center">Made with ❤️ by the Akhil</p>
 <p align="center">
