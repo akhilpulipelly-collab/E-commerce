@@ -94,9 +94,6 @@ const Footer: React.FC = () => {
 
         {/* Bottom Line */}
         <div className="pt-8 border-t border-[#3D1A12]/10 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-sm text-[#3D1A12]/50 font-medium">
-          <div className="order-2 md:order-1">
-            © 2024 ZAYQ. All rights reserved.
-          </div>
           <div className="flex space-x-8 order-1 md:order-2">
             <Link
               to="/privacy-policy"

@@ -31,7 +31,7 @@ const Navbar: React.FC = () => {
             to={"/"}
             className="text-2xl md:text-3xl font-bold tracking-tight text-[#3D1A12]"
           >
-            ZAYQ
+            Kasim
           </Link>
         </div>
 
